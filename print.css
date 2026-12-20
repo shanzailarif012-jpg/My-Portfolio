@@ -1,0 +1,142 @@
+@page {
+  size: A4;
+  margin: 12mm;
+}
+
+* {
+  box-shadow: none !important;
+  text-shadow: none !important;
+  backdrop-filter: none !important;
+}
+
+body {
+  background: #ffffff !important;
+  color: #111827 !important;
+  font-size: 10pt;
+  line-height: 1.4;
+}
+
+.no-print,
+.navbar,
+.bg-effects,
+.scroll-progress,
+.custom-cursor,
+.hero-card,
+.hero-cta,
+.hero-socials,
+.status-badge,
+.filter-pills,
+.project-image,
+.project-footer,
+#contact,
+.footer,
+#topBtn,
+.modal-backdrop,
+.toast,
+.about-highlight {
+  display: none !important;
+}
+
+.print-only-header {
+  display: block !important;
+  border-bottom: 2px solid #111827;
+  padding-bottom: 8px;
+  margin-bottom: 12px;
+}
+
+.print-only-header h1 {
+  font-size: 19pt;
+  margin-bottom: 2px;
+}
+
+.print-subtitle {
+  font-weight: 700;
+  color: #374151;
+}
+
+.print-contact {
+  font-size: 8.8pt;
+  color: #4b5563;
+  margin-top: 3px;
+}
+
+.hero {
+  padding: 0 0 8px 0 !important;
+}
+
+.hero .greeting,
+.hero-title,
+.typing-wrapper {
+  display: none !important;
+}
+
+.section {
+  padding: 8px 0 !important;
+}
+
+.section-header {
+  margin-bottom: 6px !important;
+  border-bottom: 1px solid #d1d5db;
+  padding-bottom: 2px;
+}
+
+.section-header h2 {
+  font-size: 12.5pt !important;
+}
+
+.section-tag {
+  display: none !important;
+}
+
+.glass-card {
+  background: #ffffff !important;
+  border: 1px solid #e5e7eb !important;
+  border-radius: 6px !important;
+  padding: 7px 10px !important;
+  break-inside: avoid;
+}
+
+.reveal {
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+.bento-about {
+  grid-template-columns: 1fr !important;
+}
+
+.skills-grid {
+  grid-template-columns: repeat(3, 1fr) !important;
+  gap: 6px !important;
+}
+
+.skill-card.hidden,
+.timeline-item.hidden,
+.project-card.hidden,
+.challenge-card.hidden {
+  display: block !important;
+}
+
+.skill-bar {
+  background: #e5e7eb !important;
+  height: 4px !important;
+}
+
+.skill-fill {
+  background: #111827 !important;
+}
+
+.timeline {
+  padding-left: 0 !important;
+  gap: 6px !important;
+}
+
+.timeline::before,
+.timeline-dot {
+  display: none !important;
+}
+
+.projects-grid {
+  grid-template-columns: repeat(2, 1fr) !important;
+  gap: 6px !important;
+}

@@ -1,582 +1,613 @@
 <!doctype html>
-<html lang="en">
-
+<html lang="en" data-theme="dark" data-accent="violet">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>Muhammad Shanzail | Backend & AI Developer | Python Developer | Portfolio | shanzailarif012-jpg</title>
-
-  <meta name="description"
-    content="Muhammad Shanzail is a Python Developer specializing in Python programming, problem solving, OOP, data structures, automation and practical Python projects." />
-  <meta name="keywords"
-    content="Muhammad Shanzail, shanzailarif012-jpg, muhammad shanzail, Muhammad Shanzail Portfolio,muhammad shanzail portfolio, Shanzail Portfolio, Python Developer, Python Programmer, Python Projects, Python Mini Projects, Python OOP, Python Data Structures, Python Problem Solving, Python Coding, 100 Days Python Code Challenge, Python Developer Portfolio">
-
-  <meta name="author" content="Muhammad Shanzail">
-
-  <link rel="canonical" href="https://shanzailarif012-jpg.github.io/My-Portfolio/">
-
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
-    rel="stylesheet" />
-
+  <title>Muhammad Shanzail | Backend &amp; AI Developer | Python Developer | Portfolio | shanzailarif012-jpg</title>
+  <meta name="description" content="Muhammad Shanzail is a Backend & AI Developer specializing in Python programming, MySQL, OOP, data structures, automation, and intelligent AI tools." />
+  <meta name="keywords" content="Muhammad Shanzail, shanzailarif012-jpg, Shanzail Portfolio, Python Developer, Backend Developer, AI Developer, Python Projects, 100 Days Python Code Challenge" />
+  <meta name="author" content="Muhammad Shanzail" />
+  <link rel="canonical" href="https://shanzailarif012-jpg.github.io/My-Portfolio/" />
   <link rel="shortcut icon" href="assets/icon.png" type="image/x-icon" />
 
+  <!-- Google Fonts & Font Awesome -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
 
+  <!-- Separate Stylesheets -->
   <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="print.css" media="print" />
 </head>
 
 <body>
-  <div class="cursor"></div>
+  <!-- Scroll Progress & Custom Cursor -->
+  <div class="scroll-progress no-print" id="scrollProgress"></div>
+  <div class="custom-cursor no-print" id="customCursor"></div>
 
-  <header>
-    <nav class="navbar">
-      <div class="logo">
-        <a href="index.html"> Dev<span>.</span>Shanzail </a>
-      </div>
+  <!-- Animated Background Effects -->
+  <div class="bg-effects no-print" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="grid-overlay"></div>
+  </div>
 
-      <ul class="nav-links">
-        <li><a href="#home">Home</a></li>
+  <!-- Navbar -->
+  <header class="navbar no-print">
+    <div class="container nav-content">
+      <a href="#home" class="logo">
+        <span class="logo-dot"></span>
+        Dev<span>.</span>Shanzail
+      </a>
 
-        <li><a href="#about">About</a></li>
-
-        <li><a href="#skills">Skills</a></li>
-
-        <li><a href="#projects">Projects</a></li>
-
-        <li><a href="assets/Muhammad_Shanzail_Backend_Developer_CV.pdf" target="_blank">Resume</a></li>
-
-        <li><a href="#education">Education</a></li>
-
-        <li><a href="#experience">Experience</a></li>
-
-        <li><a href="#contact">Contact</a></li>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience &amp; Edu</a></li>
+        <li><a href="assets/Muhammad_Shanzail_Backend_Developer_CV.pdf" target="_blank" class="nav-link">Resume PDF</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
       </ul>
 
-      <div class="nav-icons">
-        <button id="themeToggle">
-          <i class="fa-solid fa-moon"></i>
+      <div class="nav-actions">
+        <div class="accent-picker" title="Switch Accent Theme">
+          <button class="accent-btn" data-set-accent="violet" style="--swatch:#7c5cff" aria-label="Violet theme"></button>
+          <button class="accent-btn" data-set-accent="cyan" style="--swatch:#06b6d4" aria-label="Cyan theme"></button>
+          <button class="accent-btn" data-set-accent="emerald" style="--swatch:#10b981" aria-label="Emerald theme"></button>
+          <button class="accent-btn" data-set-accent="rose" style="--swatch:#f43f5e" aria-label="Rose theme"></button>
+        </div>
+
+        <button class="icon-btn" id="cmdTrigger" title="Quick Actions (Ctrl + K)">⌘K</button>
+
+        <button class="icon-btn" id="themeToggle" title="Toggle Dark/Light Mode" aria-label="Toggle Theme">
+          <i class="fa-solid fa-sun sun-icon"></i>
+          <i class="fa-solid fa-moon moon-icon"></i>
         </button>
 
-        <div class="menu-btn">
+        <button class="icon-btn mobile-toggle" id="mobileToggle" aria-label="Toggle Menu">
           <i class="fa-solid fa-bars"></i>
-        </div>
+        </button>
       </div>
-    </nav>
+    </div>
   </header>
 
-  <section id="home" class="hero">
-    <div class="hero-content">
-      <p>Hello, I'm</p>
-
+  <main>
+    <!-- Print-Only Resume Header -->
+    <section class="print-only-header">
       <h1>Muhammad Shanzail</h1>
-
-      <h2>
-        <span id="typing"></span>
-      </h2>
-
-      <p class="hero-text">
-        Backend & AI Developer who builds reliable Python and MySQL applications, solves complex problems with clean, well-structured code, and explores modern AI tools to create smarter solutions.
+      <p class="print-subtitle">Backend &amp; AI Developer | Python &amp; MySQL Engineer</p>
+      <p class="print-contact">
+        Email: shanzailarif012@gmail.com | WhatsApp: +92 318 3779968 | GitHub: github.com/shanzailarif012-jpg | LinkedIn: linkedin.com/in/muhammad-shanzail-arif-7ba171258
       </p>
+    </section>
 
-      <div class="hero-buttons">
-        <a href="#projects" class="btn"> View Projects </a>
-
-        <a href="#contact" class="btn-outline"> Contact Me </a>
-      </div>
-
-      <div class="socials">
-        <a href="https://github.com/shanzailarif012-jpg" target="_blank">
-          <i class="fab fa-github"></i>
-        </a>
-
-        <a href="https://www.linkedin.com/in/muhammad-shanzail-arif-7ba171258" target="_blank">
-          <i class="fab fa-linkedin"></i>
-        </a>
-
-        <a href="https://www.instagram.com/shanzail_here7/" target="_blank">
-          <i class="fab fa-instagram"></i>
-        </a>
-      </div>
-    </div>
-
-    <div class="hero-image">
-      <img src="assets/profilepic.jpg" alt="Muhammad Shanzail" />
-    </div>
-  </section>
-
-  <section id="about">
-    <div class="container">
-      <h2 class="section-title">About Me</h2>
-
-      <p id="aboutme">
-        I'm Muhammad Shanzail, a Backend and AI Developer who writes clean, modular code and builds reliable software with Python and MySQL. I design structured backend systems, optimize databases, and create intelligent tools like my voice-controlled AI assistant, Jarvis. I'm focused on growing into scalable backend engineering and AI-driven solutions by building real-world projects and mastering modern technologies.
-      </p>
-    </div>
-  </section>
-
-  <section id="skills">
-    <div class="container">
-      <h2 class="section-title">Skills</h2>
-
-      <div class="skills-grid">
-        <div class="skill-card">
-          <!-- <i class="fab fa-python"></i> -->
-          <img src="assets/python.png" alt="pythonlogo" />
-
-          <h3>Python</h3>
-        </div>
-
-        <div class="skill-card">
-          <img src="assets/html-5.png" alt="htmllogo" />
-
-          <h3>HTML</h3>
-        </div>
-        <div class="skill-card">
-          <img src="assets/css-3.png" alt="cssLogo" />
-
-          <h3>CSS</h3>
-        </div>
-        <div class="skill-card">
-          <img src="assets/MySql.jpg" alt="MySQLLogo" />
-
-          <h3>MySQL</h3>
-        </div>
-
-        <div class="skill-card">
-          <i class="fab fa-git-alt"></i>
-
-          <h3>Git</h3>
-        </div>
-
-        <div class="skill-card">
-          <i class="fab fa-github"></i>
-
-          <h3>GitHub</h3>
-        </div>
-
-        <div class="skill-card">
-          <!-- <i class="fa-solid fa-brain"></i> -->
-          <img src="assets/claude.png" alt="" />
-
-          <h3>Claude AI</h3>
-        </div>
-
-        <div class="skill-card">
-          <i class="fa-solid fa-bug"></i>
-
-          <h3>Debugging</h3>
-        </div>
-
-        <div class="skill-card">
-          <i class="fa-solid fa-lightbulb"></i>
-
-          <h3>Problem Solving</h3>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- <section id="projects">
-      <div class="container">
-        <h2 class="section-title">Projects</h2>
-
-        <div class="project-card">
-          <h3>Python Projects</h3>
-
-          <p>
-            Collection of Python projects created to strengthen programming
-            fundamentals using functions, modules, and real coding practice.
-          </p>
-
-          <div class="tech">
-            <span>Python</span>
-
-            <span>Functions</span>
-
-            <span>Random Module</span>
+    <!-- HERO SECTION -->
+    <section id="home" class="hero container">
+      <div class="hero-grid">
+        <div class="reveal active">
+          <div class="status-badge no-print">
+            <span class="pulse-dot"></span>
+            Open to Backend &amp; Python AI Opportunities
           </div>
 
-          <a
-            class="btn"
-            target="_blank"
-            href="https://github.com/shanzailarif012-jpg/Python-Projects"
-          >
-            View on GitHub
-          </a>
+          <p class="greeting">Hello, I'm</p>
+          <h1 class="hero-title">
+            <span class="gradient-text">Muhammad Shanzail</span>
+          </h1>
+
+          <div class="typing-wrapper">
+            <span class="mono-prefix">&gt;_</span>
+            <span id="typing"></span><span class="cursor-blink">|</span>
+          </div>
+
+          <p class="hero-desc">
+            Backend &amp; AI Developer who builds reliable Python and MySQL applications, solves complex problems
+            with clean, well-structured code, and explores modern AI tools to create smarter solutions.
+          </p>
+
+          <div class="hero-cta no-print">
+            <a href="assets/Muhammad_Shanzail_Backend_Developer_CV.pdf" target="_blank" class="btn btn-primary">
+              <i class="fa-solid fa-file-arrow-down"></i> Download CV
+            </a>
+            <button class="btn btn-secondary" id="printResumeBtn">
+              <i class="fa-solid fa-print"></i> Print Interactive Resume
+            </button>
+            <a href="#projects" class="btn btn-secondary">View Projects</a>
+            <button class="btn btn-ghost" id="copyEmailBtn" data-email="shanzailarif012@gmail.com">
+              <i class="fa-regular fa-copy"></i> Copy Email
+            </button>
+          </div>
+
+          <div class="hero-socials no-print">
+            <a href="https://github.com/shanzailarif012-jpg" target="_blank" rel="noopener" class="social-pill">
+              <i class="fab fa-github"></i> GitHub
+            </a>
+            <a href="https://www.linkedin.com/in/muhammad-shanzail-arif-7ba171258" target="_blank" rel="noopener" class="social-pill">
+              <i class="fab fa-linkedin"></i> LinkedIn
+            </a>
+            <a href="https://www.instagram.com/shanzail_here7/" target="_blank" rel="noopener" class="social-pill">
+              <i class="fab fa-instagram"></i> Instagram
+            </a>
+            <a href="https://wa.me/923183779968" target="_blank" rel="noopener" class="social-pill">
+              <i class="fab fa-whatsapp"></i> WhatsApp
+            </a>
+          </div>
         </div>
 
-        <div class="project-card">
+        <!-- Bento Profile Card -->
+        <div class="hero-card glass-card reveal active no-print">
+          <div class="profile-avatar-wrap">
+            <div class="profile-ring">
+              <img
+                src="assets/profilepic.jpg"
+                alt="Muhammad Shanzail"
+                class="profile-img"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';"
+              />
+              <div class="avatar-fallback">MS</div>
+            </div>
+          </div>
+
+          <div class="bento-stats">
+            <div class="stat-box">
+              <span class="stat-num">3</span>
+              <span class="stat-label">Internships</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-num">100 Days</span>
+              <span class="stat-label">Python Challenge</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-num">AI + SQL</span>
+              <span class="stat-label">Core Stack</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-num">BSCS '27</span>
+              <span class="stat-label">Education</span>
+            </div>
+          </div>
+
+          <div class="code-snippet">
+            <div class="code-header">
+              <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+              <span class="code-file">shanzail_profile.py</span>
+            </div>
+            <pre><code><span class="kw">developer</span> = {
+  <span class="key">"name"</span>: <span class="str">"Muhammad Shanzail"</span>,
+  <span class="key">"role"</span>: <span class="str">"Backend &amp; AI Developer"</span>,
+  <span class="key">"stack"</span>: [<span class="str">"Python"</span>, <span class="str">"MySQL"</span>, <span class="str">"Claude AI"</span>],
+  <span class="key">"highlight"</span>: <span class="str">"Jarvis Voice AI Assistant"</span>
+}</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section container">
+      <div class="section-header reveal">
+        <span class="section-tag">01 / Profile</span>
+        <h2>About Me</h2>
+      </div>
+      <div class="bento-about reveal">
+        <div class="glass-card about-main">
+          <h3>Backend &amp; AI Engineering Mindset</h3>
+          <p id="aboutme">
+            I'm Muhammad Shanzail, a Backend and AI Developer who writes clean, modular code and builds reliable software with Python and MySQL. I design structured backend systems, optimize databases, and create intelligent tools like my voice-controlled AI assistant, Jarvis. I'm focused on growing into scalable backend engineering and AI-driven solutions by building real-world projects and mastering modern technologies.
+          </p>
+        </div>
+        <div class="glass-card about-highlight">
+          <i class="fa-solid fa-database highlight-icon"></i>
+          <h4>Structured Systems</h4>
+          <p>Strong command of Python OOP, File Handling, Data Structures &amp; MySQL database design.</p>
+        </div>
+        <div class="glass-card about-highlight">
+          <i class="fa-solid fa-robot highlight-icon"></i>
+          <h4>AI &amp; Automation</h4>
+          <p>Building practical intelligent workflows with Claude AI and voice-driven Python automation.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="section container">
+      <div class="section-header reveal">
+        <span class="section-tag">02 / Technical Stack</span>
+        <h2>Skills</h2>
+        <div class="filter-pills no-print" id="skillFilters">
+          <button class="filter-btn active" data-skill-filter="all">All (9)</button>
+          <button class="filter-btn" data-skill-filter="backend">Backend &amp; DB</button>
+          <button class="filter-btn" data-skill-filter="ai">AI &amp; Core</button>
+          <button class="filter-btn" data-skill-filter="frontend">Web</button>
+          <button class="filter-btn" data-skill-filter="tools">Tools</button>
+        </div>
+      </div>
+
+      <div class="skills-grid reveal" id="skillsGrid">
+        <div class="glass-card skill-card" data-category="backend">
+          <div class="skill-head">
+            <div class="skill-icon-box">
+              <img src="assets/python.png" alt="Python" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+              <i class="fab fa-python" style="display:none;"></i>
+            </div>
+            <div class="skill-meta"><span class="skill-name">Python</span><span class="skill-pct">92%</span></div>
+          </div>
+          <div class="skill-bar"><div class="skill-fill" data-level="92"></div></div>
+        </div>
+
+        <div class="glass-card skill-card" data-category="backend">
+          <div class="skill-head">
+            <div class="skill-icon-box">
+              <img src="assets/MySql.jpg" alt="MySQL" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+              <i class="fa-solid fa-database" style="display:none;"></i>
+            </div>
+            <div class="skill-meta"><span class="skill-name">MySQL</span><span class="skill-pct">88%</span></div>
+          </div>
+          <div class="skill-bar"><div class="skill-fill" data-level="88"></div></div>
+        </div>
+
+        <div class="glass-card skill-card" data-category="ai">
+          <div class="skill-head">
+            <div class="skill-icon-box">
+              <img src="assets/claude.png" alt="Claude AI" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+              <i class="fa-solid fa-brain" style="display:none;"></i>
+            </div>
+            <div class="skill-meta"><span class="skill-name">Claude AI</span><span class="skill-pct">86%</span></div>
+          </div>
+          <div class="skill-bar"><div class="skill-fill" data-level="86"></div></div>
+        </div>
+
+        <div class="glass-card skill-card" data-category="frontend">
+          <div class="skill-head">
+            <div class="skill-icon-box">
+              <img src="assets/html-5.png" alt="HTML" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+              <i class="fab fa-html5" style="display:none;"></i>
+            </div>
+            <div class="skill-meta"><span class="skill-name">HTML5</span><span class="skill-pct">90%</span></div>
+          </div>
+          <div class="skill-bar"><div class="skill-fill" data-level="90"></div></div>
+        </div>
+
+        <div class="glass-card skill-card" data-category="frontend">
+          <div class="skill-head">
+            <div class="skill-icon-box">
+              <img src="assets/css-3.png" alt="CSS" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+              <i class="fab fa-css3-alt" style="display:none;"></i>
+            </div>
+            <div class="skill-meta"><span class="skill-name">CSS3</span><span class="skill-pct">85%</span></div>
+          </div>
+          <div class="skill-bar"><div class="skill-fill" data-level="85"></div></div>
+        </div>
+
+        <div class="glass-card skill-card" data-category="tools">
+          <div class="skill-head">
+            <div class="skill-icon-box"><i class="fab fa-git-alt"></i></div>
+            <div class="skill-meta"><span class="skill-name">Git</span><span class="skill-pct">85%</span></div>
+          </div>
+          <div class="skill-bar"><div class="skill-fill" data-level="85"></div></div>
+        </div>
+
+        <div class="glass-card skill-card" data-category="tools">
+          <div class="skill-head">
+            <div class="skill-icon-box"><i class="fab fa-github"></i></div>
+            <div class="skill-meta"><span class="skill-name">GitHub</span><span class="skill-pct">90%</span></div>
+          </div>
+          <div class="skill-bar"><div class="skill-fill" data-level="90"></div></div>
+        </div>
+
+        <div class="glass-card skill-card" data-category="ai">
+          <div class="skill-head">
+            <div class="skill-icon-box"><i class="fa-solid fa-bug"></i></div>
+            <div class="skill-meta"><span class="skill-name">Debugging</span><span class="skill-pct">92%</span></div>
+          </div>
+          <div class="skill-bar"><div class="skill-fill" data-level="92"></div></div>
+        </div>
+
+        <div class="glass-card skill-card" data-category="ai">
+          <div class="skill-head">
+            <div class="skill-icon-box"><i class="fa-solid fa-lightbulb"></i></div>
+            <div class="skill-meta"><span class="skill-name">Problem Solving</span><span class="skill-pct">94%</span></div>
+          </div>
+          <div class="skill-bar"><div class="skill-fill" data-level="94"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="section container">
+      <div class="section-header reveal">
+        <span class="section-tag">03 / Portfolio</span>
+        <h2>Featured Projects</h2>
+        <div class="filter-pills no-print" id="projectFilters">
+          <button class="filter-btn active" data-project-filter="all">All Projects</button>
+          <button class="filter-btn" data-project-filter="ai">AI Assistant</button>
+          <button class="filter-btn" data-project-filter="python">Python Systems</button>
+        </div>
+      </div>
+
+      <div class="projects-grid reveal" id="projectsGrid">
+        <!-- Jarvis AI -->
+        <article class="glass-card project-card" data-category="ai">
+          <div class="project-image">
+            <span class="project-badge">AI Assistant</span>
+            <img src="assets/projects-img/project7.png" alt="Jarvis AI Assistant" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <div class="project-img-fallback"><i class="fa-solid fa-microphone-lines"></i><span>Jarvis AI</span></div>
+          </div>
+          <div class="project-body">
+            <h3>Jarvis AI Assistant</h3>
+            <p>Voice-controlled AI assistant built in Python to automate tasks, respond intelligently, and execute system commands.</p>
+            <div class="tech-tags"><span>Python</span><span>Voice AI</span><span>Automation</span></div>
+            <div class="project-footer no-print">
+              <button class="link-btn open-modal" data-project-id="jarvis">Quick Preview</button>
+              <a href="https://github.com/shanzailarif012-jpg/Jarvis-AI-Assistant" target="_blank" rel="noopener" class="link-btn">GitHub →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Library Management System -->
+        <article class="glass-card project-card" data-category="python">
+          <div class="project-image">
+            <span class="project-badge">Python System</span>
+            <img src="assets/projects-img/project 4.png" alt="Library Management System" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <div class="project-img-fallback"><i class="fa-solid fa-book-open"></i><span>Library System</span></div>
+          </div>
+          <div class="project-body">
+            <h3>Library Management System</h3>
+            <p>Structured Python application to manage book inventories, issuing/returning records, and borrower tracking.</p>
+            <div class="tech-tags"><span>Python</span><span>OOP</span><span>File Handling</span></div>
+            <div class="project-footer no-print">
+              <button class="link-btn open-modal" data-project-id="library">Quick Preview</button>
+              <a href="https://github.com/shanzailarif012-jpg/Python-Projects/tree/main/Project%204%20Library%20Management%20System" target="_blank" rel="noopener" class="link-btn">GitHub →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Student Result Analyzer -->
+        <article class="glass-card project-card" data-category="python">
+          <div class="project-image">
+            <span class="project-badge">Data Analysis</span>
+            <img src="assets/projects-img/project 5.jpg" alt="Student Result Analyzer" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <div class="project-img-fallback"><i class="fa-solid fa-chart-column"></i><span>Result Analyzer</span></div>
+          </div>
+          <div class="project-body">
+            <h3>Student Result Analyzer</h3>
+            <p>Automated academic grading and analytics system calculating percentages, rankings, and performance summaries.</p>
+            <div class="tech-tags"><span>Python</span><span>Data Structures</span><span>Logic</span></div>
+            <div class="project-footer no-print">
+              <button class="link-btn open-modal" data-project-id="result">Quick Preview</button>
+              <a href="https://github.com/shanzailarif012-jpg/Python-Projects/tree/main/Project%205%20Student%20Result%20Analyzer" target="_blank" rel="noopener" class="link-btn">GitHub →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Fast Ticket Booker -->
+        <article class="glass-card project-card" data-category="python">
+          <div class="project-image">
+            <span class="project-badge">Booking Engine</span>
+            <img src="assets/projects-img/project6.jpg" alt="Fast Ticket Booker" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <div class="project-img-fallback"><i class="fa-solid fa-ticket"></i><span>Ticket Booker</span></div>
+          </div>
+          <div class="project-body">
+            <h3>Fast Ticket Booker</h3>
+            <p>Fast, interactive ticket reservation system handling seat availability, fare calculation, and booking receipts.</p>
+            <div class="tech-tags"><span>Python</span><span>Functions</span><span>CLI</span></div>
+            <div class="project-footer no-print">
+              <button class="link-btn open-modal" data-project-id="ticket">Quick Preview</button>
+              <a href="https://github.com/shanzailarif012-jpg/Python-Projects/tree/main/Project%206%20Fast%20Ticket%20Booker" target="_blank" rel="noopener" class="link-btn">GitHub →</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 100 Days Python Code Challenge -->
+        <article class="glass-card challenge-card" data-category="python">
           <h3>100-Days-Python-Code-Challenge</h3>
-
           <p>
-            A daily Python coding challenge focused on improving
-            problem-solving, Object-Oriented Programming (OOP), data structures,
-            file handling, and building practical mini projects through
-            consistent hands-on practice.
+            A daily Python coding challenge focused on improving problem-solving, Object-Oriented Programming (OOP),
+            data structures, file handling, debugging, and practical Python programming.
           </p>
-
-          <div class="tech">
-            <span>25 Questions Daily</span>
-            <span>Python</span>
-            <span>Functions</span>
-            <span>Recrusion</span>
-            <span>Object-Oriented Programming (OOP)</span>
-            <span>Data Structures</span>
-            <span>File Handling</span>
-            <span>Problem Solving</span>
-            <span>Debugging</span>
+          <div class="tech-tags">
+            <span>Python</span><span>Functions</span><span>Recursion</span><span>OOP</span>
+            <span>Data Structures</span><span>File Handling</span><span>Problem Solving</span><span>Debugging</span>
           </div>
+          <div class="no-print">
+            <a href="https://github.com/shanzailarif012-jpg/100-Days-Python-Code-Challenge" target="_blank" rel="noopener" class="btn btn-primary">
+              <i class="fab fa-github"></i> Explore Repository →
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
 
-          <a
-            class="btn"
-            target="_blank"
-            href="https://github.com/shanzailarif012-jpg/100-Days-Python-Code-Challenge"
-          >
-            View on GitHub
-          </a>
+    <!-- EXPERIENCE & EDUCATION TIMELINE -->
+    <section id="experience" class="section container">
+      <div class="section-header reveal">
+        <span class="section-tag">04 / Resume Journey</span>
+        <h2>Experience &amp; Education</h2>
+        <div class="filter-pills no-print" id="timelineFilters">
+          <button class="filter-btn active" data-timeline="all">All</button>
+          <button class="filter-btn" data-timeline="experience">Experience (3)</button>
+          <button class="filter-btn" data-timeline="education">Education</button>
         </div>
       </div>
-    </section> -->
 
-  <!-- ----------------------------------------------- -->
-
-
-
-  <div id="projects" class="container">
-    <h2 class="section-title">Projects</h2>
-    <div class="projects-grid">
-      <!-- Project 1 -->
-      <!-- <a href="https://github.com/shanzailarif012-jpg/Python-Projects/tree/main/Project%201%20Snake%20Water%20Gun%20Game"
-        target="_blank" rel="noopener noreferrer" class="project-card">
-
-        <div class="project-image">
-          <img src="assets/projects-img/project 1.png" alt="Snake, Water, Gun Game by Muhammad Shanzail">
-        </div>
-
-        <div class="project-content">
-          <h3>Snake, Water, Gun Game</h3>
-          <span>View on GitHub →</span>
-        </div>
-
-      </a> -->
-      <!-- Project 2 -->
-      <!-- <a href="https://github.com/shanzailarif012-jpg/Python-Projects/tree/main/Project%202%20The%20Perfect%20Guess"
-        target="_blank" rel="noopener noreferrer" class="project-card">
-
-        <div class="project-image">
-          <img src="assets/projects-img/project 2.png" alt="The Perfect Guess by Muhammad Shanzail">
-        </div>
-
-        <div class="project-content">
-          <h3>The Perfect Guess</h3>
-          <span>View on GitHub →</span>
-        </div>
-
-      </a> -->
-
-
-      <!-- Project 3 -->
-      <!-- <a href="https://github.com/shanzailarif012-jpg/Python-Projects/tree/main/Project%203%20Bank_Management_System"
-        target="_blank" rel="noopener noreferrer" class="project-card">
-
-        <div class="project-image">
-          <img src="assets/projects-img/project 3.png" alt="Bank Management System by Muhammad Shanzail">
-        </div>
-
-        <div class="project-content">
-          <h3>Bank Management System</h3>
-          <span>View on GitHub →</span>
-        </div>
-
-      </a> -->
-      <!-- Project 4 -->
-      <a href="https://github.com/shanzailarif012-jpg/Python-Projects/tree/main/Project%204%20Library%20Management%20System"
-        target="_blank" class="project-card">
-
-        <div class="project-image">
-          <img src="assets/projects-img/project 4.png" alt="Library Management System by Muhammad Shanzail">
-        </div>
-
-        <div class="project-content">
-          <h3>Library Management System</h3>
-          <span>View on GitHub →</span>
-        </div>
-
-      </a>
-      <!-- Project 5 -->
-      <a href="https://github.com/shanzailarif012-jpg/Python-Projects/tree/main/Project%205%20Student%20Result%20Analyzer"
-        target="_blank" class="project-card">
-
-        <div class="project-image">
-          <img src="assets/projects-img/project 5.jpg" alt=" Student Result Analyzer by Muhammad Shanzail">
-        </div>
-
-        <div class="project-content">
-          <h3> Student Result Analyzer</h3>
-          <span>View on GitHub →</span>
-        </div>
-
-      </a>
-
-      <!-- Project 6 -->
-      <a href="https://github.com/shanzailarif012-jpg/Python-Projects/tree/main/Project%206%20Fast%20Ticket%20Booker"
-        target="_blank" rel="noopener noreferrer" class="project-card">
-
-        <div class="project-image">
-          <img src="assets/projects-img/project6.jpg" alt="Fast Ticket Booker by Muhammad Shanzail">
-        </div>
-
-        <div class="project-content">
-          <h3>Fast Ticket Booker</h3>
-          <span>View on GitHub →</span>
-        </div>
-
-      </a>
-
-      <!-- Project 7 -->
-      <a href="https://github.com/shanzailarif012-jpg/Jarvis-AI-Assistant"
-        target="_blank" rel="noopener noreferrer" class="project-card">
-
-        <div class="project-image">
-          <img src="assets/projects-img/project7.png" alt="Jarvis AI Assistant by Muhammad Shanzail">
-        </div>
-
-        <div class="project-content">
-          <h3>Jarvis AI Assistant</h3>
-          <span>View on GitHub →</span>
-        </div>
-
-      </a>
-
-
-      <!-- Python Challenge Project -->
-      <a href="https://github.com/shanzailarif012-jpg/100-Days-Python-Code-Challenge" target="_blank"
-        rel="noopener noreferrer" class="challenge-card">
-
-        <div class="challenge-content">
-
-          <h3>100-Days-Python-Code-Challenge</h3>
-
-          <p>
-            A daily Python coding challenge focused on improving
-            problem-solving, Object-Oriented Programming (OOP),
-            data structures, file handling, debugging, and
-            practical Python programming.
-          </p>
-
-          <div class="tech">
-            <span>Python</span>
-            <span>Functions</span>
-            <span>Recursion</span>
-            <span>OOP</span>
-            <span>Data Structures</span>
-            <span>File Handling</span>
-            <span>Problem Solving</span>
-            <span>Debugging</span>
+      <div class="timeline reveal" id="timelineList">
+        <!-- Exp 1 -->
+        <article class="timeline-item glass-card" data-type="experience">
+          <div class="timeline-dot"></div>
+          <div class="timeline-meta">
+            <span class="badge">Experience</span>
+            <span class="date">Oct 2026 — Nov 2026</span>
           </div>
-
-          <span class="github-btn">
-            View on GitHub →
-          </span>
-
-        </div>
-
-      </a>
-
-    </div>
-  </div>
-  
-  
-<!-- ===========================
-     EDUCATION SECTION
-=========================== -->
-
-<section id="education">
-
-    <div class="container">
-
-        <h2 class="section-title">Education</h2>
-
-        <div class="education-timeline">
-
-            <div class="education-item">
-
-                <div class="education-dot"></div>
-
-                <div class="education-content">
-
-                    <h3>BS Computer Science</h3>
-
-                    <p>2023 - 2027</p>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- ===========================
-     EXPERIENCE SECTION
-=========================== -->
-
-<section id="experience">
-
-    <div class="container">
-
-        <h2 class="section-title">Experience</h2>
-
-        <div class="experience-timeline">
-
-
-            <!-- Experience 1 -->
-
-            <div class="experience-item">
-
-                <div class="experience-dot"></div>
-
-                <div class="experience-content">
-
-                    <span class="experience-date">
-                        Oct-2026 - Nov-2026
-                    </span>
-
-                    <h3>Python Developer Intern</h3>
-
-                    <h4>Arch Technologies</h4>
-
-                    <p>
-                        Working as a Python Developer Intern at Arch Technologies, gaining hands-on experience in Python development, practical projects, and problem-solving through real-world applications.
-                    </p>
-
-                    <span class="work-type">Remote Internship</span>
-
-                </div>
-
-            </div>
-
-
-            <!-- Experience 2 -->
-
-            <div class="experience-item">
-
-                <div class="experience-dot"></div>
-
-                <div class="experience-content">
-
-                    <span class="experience-date">
-                        Sep-2026
-                    </span>
-
-                    <h3>Python Developer Intern</h3>
-
-                    <h4>CodeAlpha</h4>
-
-                    <p>
-                        Worked as a Python Programming Intern at CodeAlpha, developing Python skills through hands-on projects and strengthening problem-solving abilities.
-                    </p>
-
-                    <span class="work-type">Remote Internship</span>
-
-                </div>
-
-            </div>
-
-            <!-- Experience 3 -->
-            <div class="experience-item">
-
-                <div class="experience-dot"></div>
-
-                <div class="experience-content">
-
-                    <span class="experience-date">
-                        Aug 2026 - Sep 2026
-                    </span>
-
-                    <h3>Python Developer Intern</h3>
-
-                    <h4>DecodeLabs</h4>
-
-                    <p>
-                        Worked as a Python Programming Intern at DecodeLabs, gaining hands-on experience through real-world projects while improving Python, problem-solving, and development skills.
-                    </p>
-
-                    <span class="work-type">Remote Internship</span>
-
-                </div>
-
-            </div>
-
-
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- ===========================
-     Contact SECTION
-=========================== -->
-
-  <section id="contact">
-    <div class="container">
-      <h2 class="section-title">Contact Me</h2>
-
-      <div class="contact-grid">
-        <div>
-          <a href="mailto:shanzailarif012@gmail.com">
-            <i class="fa-solid fa-envelope fa-beat" style="color: rgb(116, 192, 252)"></i>
-            <p>shanzailarif012@gmail.com</p>
-          </a>
-        </div>
-
-        <div>
-          <a class="wa-btn" href="https://wa.me/923183779968" target="_blank" rel="noopener">
-            <i class="fa-brands fa-whatsapp fa-beat" style="color: rgb(99, 230, 190)"></i>
-            <p>
-              <!-- <a class="wa-btn" href="https://wa.me/923183779968" target="_blank" rel="noopener">03183779968</a> -->
-              Chat on whatsapp
-            </p>
-          </a>
-        </div>
-
-        <div>
-          <a href="https://github.com/shanzailarif012-jpg" target="_blank">
-            <i class="fa-brands fa-github fa-beat"></i>
-            <p>github.com/shanzailarif012-jpg</p>
-          </a>
-        </div>
-
-        <div>
-          <a href="https://www.linkedin.com/in/muhammad-shanzail-arif-7ba171258" target="_blank">
-            <i class="fa-brands fa-linkedin fa-beat" style="color: rgb(69, 7, 245)"></i>
-
-            <p>linkedin.com/in/muhammad-shanzail-arif-7ba171258</p>
-          </a>
-        </div>
+          <h3>Python Developer Intern</h3>
+          <p class="company">Arch Technologies</p>
+          <p class="timeline-desc">
+            Working as a Python Developer Intern at Arch Technologies, gaining hands-on experience in Python development, practical projects, and problem-solving through real-world applications.
+          </p>
+          <span class="work-type">Remote Internship</span>
+        </article>
+
+        <!-- Exp 2 -->
+        <article class="timeline-item glass-card" data-type="experience">
+          <div class="timeline-dot"></div>
+          <div class="timeline-meta">
+            <span class="badge">Experience</span>
+            <span class="date">Sep 2026</span>
+          </div>
+          <h3>Python Developer Intern</h3>
+          <p class="company">CodeAlpha</p>
+          <p class="timeline-desc">
+            Worked as a Python Programming Intern at CodeAlpha, developing Python skills through hands-on projects and strengthening problem-solving abilities.
+          </p>
+          <span class="work-type">Remote Internship</span>
+        </article>
+
+        <!-- Exp 3 -->
+        <article class="timeline-item glass-card" data-type="experience">
+          <div class="timeline-dot"></div>
+          <div class="timeline-meta">
+            <span class="badge">Experience</span>
+            <span class="date">Aug 2026 — Sep 2026</span>
+          </div>
+          <h3>Python Developer Intern</h3>
+          <p class="company">DecodeLabs</p>
+          <p class="timeline-desc">
+            Worked as a Python Programming Intern at DecodeLabs, gaining hands-on experience through real-world projects while improving Python, problem-solving, and development skills.
+          </p>
+          <span class="work-type">Remote Internship</span>
+        </article>
+
+        <!-- Education -->
+        <article class="timeline-item glass-card" data-type="education" id="education">
+          <div class="timeline-dot"></div>
+          <div class="timeline-meta">
+            <span class="badge badge-edu">Education</span>
+            <span class="date">2023 — 2027</span>
+          </div>
+          <h3>BS Computer Science</h3>
+          <p class="company">Undergraduate Degree</p>
+          <p class="timeline-desc">
+            Focused on Programming Fundamentals, Object-Oriented Programming, Data Structures, Database Systems (MySQL), and Artificial Intelligence.
+          </p>
+        </article>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <footer>
-    <p>© 2026 Muhammad Shanzail | Backend & AI Developer</p>
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section container no-print">
+      <div class="section-header reveal">
+        <span class="section-tag">05 / Connect</span>
+        <h2>Contact Me</h2>
+      </div>
+
+      <div class="contact-grid reveal">
+        <div class="contact-cards">
+          <a href="mailto:shanzailarif012@gmail.com" class="glass-card contact-tile">
+            <i class="fa-solid fa-envelope"></i>
+            <strong>Email</strong>
+            <span>shanzailarif012@gmail.com</span>
+          </a>
+
+          <a href="https://wa.me/923183779968" target="_blank" rel="noopener" class="glass-card contact-tile">
+            <i class="fa-brands fa-whatsapp" style="color:#25d366;"></i>
+            <strong>WhatsApp</strong>
+            <span>Chat (+92 318 3779968)</span>
+          </a>
+
+          <a href="https://github.com/shanzailarif012-jpg" target="_blank" rel="noopener" class="glass-card contact-tile">
+            <i class="fa-brands fa-github"></i>
+            <strong>GitHub</strong>
+            <span>shanzailarif012-jpg</span>
+          </a>
+
+          <a href="https://www.linkedin.com/in/muhammad-shanzail-arif-7ba171258" target="_blank" rel="noopener" class="glass-card contact-tile">
+            <i class="fa-brands fa-linkedin" style="color:#0a66c2;"></i>
+            <strong>LinkedIn</strong>
+            <span>muhammad-shanzail-arif</span>
+          </a>
+        </div>
+
+        <!-- Direct WhatsApp / Email Quick Message Form (No Database Required) -->
+        <form class="glass-card contact-form" id="contactForm">
+          <h3>Quick Chat / Direct Message</h3>
+          <p class="sub">Apna message likhein aur directly WhatsApp ya Email par send karein (no database needed).</p>
+          <div class="form-group">
+            <label for="senderName">Your Name</label>
+            <input type="text" id="senderName" placeholder="Ali Khan" required />
+          </div>
+          <div class="form-group">
+            <label for="senderEmail">Your Email</label>
+            <input type="email" id="senderEmail" placeholder="ali@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="senderMsg">Message</label>
+            <textarea id="senderMsg" rows="3" placeholder="Hi Shanzail, I'd like to discuss a project/opportunity..." required></textarea>
+          </div>
+          <div class="form-actions">
+            <button type="button" class="btn btn-whatsapp" id="sendWhatsappBtn">
+              <i class="fa-brands fa-whatsapp"></i> Send on WhatsApp
+            </button>
+            <button type="submit" class="btn btn-primary" id="sendEmailBtn">
+              <i class="fa-solid fa-envelope"></i> Send via Email
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer no-print">
+    <div class="container footer-content">
+      <p>© <span id="year">2026</span> Muhammad Shanzail | Backend &amp; AI Developer</p>
+      <a href="#home" class="back-top">Back to Top ↑</a>
+    </div>
   </footer>
 
-  <button id="topBtn">
+  <button id="topBtn" class="no-print" aria-label="Back to Top">
     <i class="fa-solid fa-arrow-up"></i>
   </button>
 
-  <script src="script.js"></script>
-</body>
+  <!-- Project Quick Modal -->
+  <div class="modal-backdrop no-print" id="projectModal" aria-hidden="true">
+    <div class="modal-box glass-card" role="dialog" aria-modal="true">
+      <button class="modal-close" id="closeModal" aria-label="Close Modal">✕</button>
+      <span class="badge" id="modalCategory">Project</span>
+      <h3 id="modalTitle" style="margin-top:0.5rem;">Title</h3>
+      <p id="modalDesc" class="modal-desc"></p>
+      <h4 style="margin-bottom:0.4rem;">Key Highlights</h4>
+      <ul id="modalHighlights" class="modal-points"></ul>
+      <div class="tech-tags" id="modalTech"></div>
+      <div class="modal-actions">
+        <a href="#" target="_blank" rel="noopener" class="btn btn-primary" id="modalRepo">
+          <i class="fab fa-github"></i> View on GitHub
+        </a>
+      </div>
+    </div>
+  </div>
 
+  <!-- Command Palette (Ctrl + K) -->
+  <div class="modal-backdrop no-print" id="cmdModal" aria-hidden="true">
+    <div class="cmd-box glass-card" role="dialog" aria-modal="true">
+      <input type="text" id="cmdInput" placeholder="Type a command (e.g., cv, print, skills, whatsapp, theme)..." autocomplete="off" />
+      <ul class="cmd-list" id="cmdList">
+        <li data-cmd="cv"><span>📄 Open Resume CV PDF</span><kbd>PDF</kbd></li>
+        <li data-cmd="print"><span>🖨️ Print Interactive Resume</span><kbd>Print</kbd></li>
+        <li data-cmd="whatsapp"><span>💬 Chat on WhatsApp</span><kbd>Chat</kbd></li>
+        <li data-cmd="theme"><span>🌗 Toggle Dark / Light Mode</span><kbd>Theme</kbd></li>
+        <li data-cmd="copy"><span>📋 Copy Email (shanzailarif012@gmail.com)</span><kbd>Copy</kbd></li>
+        <li data-cmd="nav:#skills"><span>⚡ Jump to Skills</span><kbd>Section</kbd></li>
+        <li data-cmd="nav:#projects"><span>🚀 Jump to Projects</span><kbd>Section</kbd></li>
+        <li data-cmd="nav:#experience"><span>💼 Jump to Experience &amp; Education</span><kbd>Section</kbd></li>
+        <li data-cmd="nav:#contact"><span>✉️ Jump to Contact</span><kbd>Section</kbd></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast no-print" id="toast"></div>
+
+  <script src="script.js" defer></script>
+</body>
 </html>
